@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>UKM D'Pixel - Kontak</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+    <div class="halaman">
+        <header class="kepala">
+            <div class="identitas-kepala">
+            <img src="images/logo.jpg" alt="Logo UKM D'Pixel" class="logo-kepala">
+            <div class="judul-kepala">
+              <h1>Kontak UKM D'Pixel</h1>
+            <p>Informasi sekretariat, kanal komunikasi, dan formulir pendaftaran atau kerja sama</p>
+             </div>
+            </div>
+           
+            <nav class="menu">
+                <a href="index.html">Beranda</a>
+                <a href="galeri.html">Galeri</a>
+                <a href="kontak.html" class="aktif">Kontak</a>
+            </nav>
+        </header>   
+
+        <main class="utama">
+            <h2>Hubungi Kami</h2>
+            <div class="kontak-layout">
+                <form class="form-kontak" action="#" method="get">
+                    <div class="field-group">
+                        <label for="nama">Nama Lengkap</label>
+                        <input type="text" id="nama" name="nama" placeholder="Masukkan nama lengkap" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="email">Email</label>
+                        <input type="email" id="email" name="email" placeholder="nama@email.com" required>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="minat">Bidang Minat / Keperluan</label>
+                        <select id="minat" name="minat">
+                            <option value="fotografi">Fotografi</option>
+                            <option value="videografi">Videografi</option>
+                            <option value="sinematografi">Sinematografi</option>
+                            <option value="dokumentasi">Permintaan Dokumentasi</option>
+                        </select>
+                    </div>
+
+                    <div class="field-group">
+                        <label for="pesan">Pesan</label>
+                        <textarea id="pesan" name="pesan" rows="4" placeholder="Tulis pesan atau pertanyaan kamu..."></textarea>
+                    </div>
+
+                    <button type="submit" class="tombol-kirim">Kirim Pesan</button>
+                </form>
+
+                <div class="info-kontak">
+                    <section>
+                        <h2>Informasi Kontak dan Sekretariat</h2>
+                        <p>
+                            Untuk keperluan kerja sama dokumentasi, liputan acara kampus, atau pertanyaan seputar keanggotaan
+                             <strong>UKM D'Pixel UNISBA</strong>, silakan hubungi kami melalui kontak di bawah ini:
+                        </p>
+
+                        <address>
+                            <strong>Sekretariat UKM D'Pixel UNISBA</strong><br>
+                            Kampus Universitas Islam Balitar (UNISBA Blitar)
+                            Jl. Majapahit No. 2–4, Sananwetan, Kota Blitar, Jawa Timur 66137.<br>
+                            Email: <a href="mailto:dpixel@unisba.ac.id">dpixel@unisba.ac.id</a><br>
+                            Telepon: <a href="tel:+6281234567890">+62 812-3456-7890</a>
+                        </address>
+                    </section>
+
+                    <section>
+                        <h2>Lokasi Kampus UNISBA Blitar</h2>
+                        <p>Peta lokasi area kampus Universitas Islam Balitar di Kota Blitar:</p>
+                        <iframe
+                        src="https://www.openstreetmap.org/export/embed.html?bbox=112.1688%2C-8.1085%2C112.1988%2C-8.0885 &amp;layer=mapnik"
+                        width="600"
+                        height="350"
+                        title="Peta Lokasi Universitas Islam Balitar Blitar">
+                        </iframe>
+                    </section>
+                </div>
+
+                <div class="tautan-resmi">
+                    <section>
+                    <p>Kunjungi akun resmi publikasi karya UKM D'Pixel UNISBA melalui tautan berikut:</p>
+                    <ul>
+                        <li>
+                            <a href="https://www.instagram.com/dpixel.official/" target="_blank" rel="noopener noreferrer">
+                                Galeri Instagram Resmi UKM D'Pixel UNISBA
+                             </a>
+                         </li>
+                        <li>
+                            <a href="https://www.youtube.com/@dpixelofficial132" target="_blank" rel="noopener noreferrer">
+                                YouTube Karya Film Pendek UKM D'Pixel UNISBA
+                            </a>
+                         </li>
+                    </ul>
+                    </section>
+                </div>
+            </div>
+        </main>
+
+        <aside class="samping">
+            <h3>Jam Operasional</h3>
+            <ul>
+                <li>Senin – Jumat: 15.30 – 18.00 WIB</li>
+                <li>Sabtu: Sesi hunting / proyek khusus</li>
+            </ul>
+        </aside>
+
+        <footer class="kaki">
+            <p>&copy; 2026 UKM D'Pixel</p>
+            <p>Sekretariat &amp; Informasi Anggota</p>
+        </footer>
+    </div>
+</body>
+</html>
